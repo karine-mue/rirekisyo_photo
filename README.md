@@ -425,4 +425,4 @@ python convert_configurable.py
 
 ## License
 
-MIT License
+MITNC-1.0 (MIT + NO CLAUDE)
